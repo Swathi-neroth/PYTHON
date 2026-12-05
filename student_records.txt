@@ -1,3 +1,0 @@
-
-Name: A, Marks: 100.0
-Name: B, Marks: 99.0
